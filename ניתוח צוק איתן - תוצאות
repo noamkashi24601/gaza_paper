@@ -1,0 +1,408 @@
+
+--- Analyzing the EXTENDED PRE-OPERATION period: 2014-03-30 to 2014-05-18 ---
+Found 20 articles for this period.
+
+--- Keyword Proximity Analysis (words near 'Gaza', 'Israel', 'Hamas', 'idf', 'palestine', 'palestinians') ---
+Top words near 'israel':
+	- peace: 17
+	- palestinian: 16
+	- talks: 15
+	- abbas: 11
+	- palestine: 11
+	- release: 10
+	- israel: 10
+	- palestinians: 10
+	- hamas: 10
+	- boycott: 9
+Top words near 'gaza':
+	- hamas: 19
+	- bank: 16
+	- west: 15
+	- palestinian: 14
+	- strip: 7
+	- since: 7
+	- israeli: 7
+	- control: 5
+	- egypt: 5
+	- military: 5
+
+
+Top words near 'palestinians':
+	- israel: 10
+	- peace: 7
+	- israelis: 7
+	- state: 7
+	- talks: 7
+	- negotiations: 4
+	- could: 4
+	- west: 4
+	- bank: 4
+	- east: 4
+
+
+Top words near 'palestine':
+	- israel: 11
+	- court: 5
+	- liberation: 4
+	- organisation: 4
+	- take: 4
+	- group: 3
+	- talks: 3
+	- face: 2
+	- release: 2
+	- last: 2
+
+
+Top words near 'hamas':
+	- gaza: 19
+	- palestinian: 15
+	- israel: 10
+	- talks: 9
+	- egypt: 9
+	- fatah: 8
+	- plo: 8
+	- abbas: 8
+	- hamas: 8
+	- government: 8
+
+
+--- General Collocations Analysis ---
+Top 10 Bigrams:
+[('tel', 'aviv'), ('islamic', 'jihad'), ('human', 'rights'), ('special', 'mission'), ('liberation', 'organisation'), ('muslim', 'brotherhood'), ('holy', 'sepulchre'), ('arrest', 'warrant'), ('john', 'kerry'), ('nine', 'months')]
+
+Top 10 Trigrams:
+[('dusty', 'foot', 'philosopher'), ('church', 'holy', 'sepulchre'), ('holy', 'fire', 'ceremony'), ('arrest', 'warrant', 'issued'), ('palestine', 'liberation', 'organisation'), ('maybe', 'cant', 'make'), ('special', 'mission', 'status'), ('decision', 'suspend', 'talks'), ('granted', 'special', 'mission'), ('secretary', 'state', 'john')]
+
+
+--- Article-Level Sentiment Analysis ---
+Mean Sentiment Score: -0.21
+Median Sentiment Score: -0.94
+Number of Positive Articles: 8 (40.00%)
+Number of Negative Articles: 12 (60.00%)
+Number of Neutral Articles: 0 (0.00%)
+
+
+--- Topic Modeling (LDA) ---
+Found 5 topics:
+Topic #1: 0.057*"abbas" + 0.044*"jews" + 0.035*"much" + 0.029*"hamas" + 0.029*"jewish" + 0.022*"views" + 0.019*"statement" + 0.016*"day" + 0.016*"world" + 0.016*"country"
+Topic #2: 0.033*"abbas" + 0.023*"kerry" + 0.023*"deal" + 0.016*"months" + 0.015*"plo" + 0.014*"sides" + 0.014*"netanyahu" + 0.013*"international" + 0.013*"hamas" + 0.013*"deadline"
+Topic #3: 0.031*"east" + 0.031*"middle" + 0.020*"world" + 0.020*"western" + 0.020*"security" + 0.017*"former" + 0.017*"view" + 0.015*"public" + 0.015*"foreign" + 0.015*"countries"
+Topic #4: 0.058*"hamas" + 0.020*"unity" + 0.020*"egypt" + 0.016*"international" + 0.016*"jewish" + 0.015*"agreement" + 0.014*"settlement" + 0.014*"fatah" + 0.013*"two" + 0.013*"movement"
+Topic #5: 0.029*"jerusalem" + 0.025*"city" + 0.024*"old" + 0.021*"week" + 0.020*"war" + 0.018*"law" + 0.017*"court" + 0.016*"groups" + 0.015*"many" + 0.015*"around"
+--- Analyzing the period BEFORE Operation Protective Edge: 2014-05-19 to 2014-07-07 ---
+Found 46 articles for this period.
+
+--- Keyword Proximity Analysis (words near 'Gaza', 'Israel', 'Hamas', 'idf', 'palestine', 'palestinians') ---
+Top words near 'gaza':
+	- israel: 45
+	- strip: 37
+	- hamas: 35
+	- west: 28
+	- israeli: 25
+	- bank: 25
+	- air: 23
+	- said: 22
+	- strikes: 19
+	- military: 14
+
+
+Top words near 'israel':
+	- gaza: 45
+	- hamas: 38
+	- palestinian: 22
+	- strip: 20
+	- said: 19
+	- rockets: 19
+	- fired: 17
+	- peace: 16
+	- west: 16
+	- two: 13
+
+
+Top words near 'palestine':
+	- israel: 4
+	- knows: 4
+	- july: 4
+	- anything: 3
+	- israeli: 3
+	- jesse: 3
+	- rosenfeld: 3
+	- jrosyfield: 3
+	- last: 2
+	- said: 2
+
+
+Top words near 'hamas':
+	- israel: 38
+	- gaza: 35
+	- israeli: 28
+	- palestinian: 27
+	- hamas: 26
+	- said: 25
+	- west: 23
+	- bank: 21
+	- government: 19
+	- fatah: 18
+
+
+Top words near 'palestinians':
+	- israeli: 21
+	- israelis: 20
+	- police: 15
+	- bank: 13
+	- killed: 13
+	- hamas: 12
+	- israel: 12
+	- said: 12
+	- jerusalem: 11
+	- peace: 11
+
+
+Top words near 'idf':
+	- israel: 5
+	- israeli: 4
+	- since: 4
+	- idfspokesperson: 4
+	- july: 4
+	- teenagers: 3
+	- bst: 3
+	- landed: 3
+	- fired: 3
+	- defence: 2
+
+
+--- General Collocations Analysis ---
+Top 10 Bigrams:
+[('condition', 'anonymity'), ('beit', 'hanina'), ('carlstrom', 'glcarlstrom'), ('gregg', 'carlstrom'), ('luba', 'samri'), ('shallow', 'grave'), ('david', 'cameron'), ('stun', 'grenades'), ('bakr', 'albaghdadi'), ('cctv', 'camera')]
+
+Top 10 Trigrams:
+[('alamud', 'wadi', 'joz'), ('martin', 'chulov', 'cases'), ('barak', 'ravid', 'barakravid'), ('ras', 'alamud', 'wadi'), ('respiratory', 'canal', 'meant'), ('clash', 'preference', 'keep'), ('attitudes', 'orders', 'everybody'), ('orders', 'everybody', 'loyal'), ('saber', 'alaloul', 'director'), ('convoys', 'tanks', 'driven')]
+
+
+--- Article-Level Sentiment Analysis ---
+Mean Sentiment Score: -0.66
+Median Sentiment Score: -1.00
+Number of Positive Articles: 9 (19.57%)
+Number of Negative Articles: 37 (80.43%)
+Number of Neutral Articles: 0 (0.00%)
+
+
+--- Topic Modeling (LDA) ---
+Found 5 topics:
+Topic #1: 0.011*"yet" + 0.009*"could" + 0.008*"world" + 0.007*"including" + 0.007*"revenge" + 0.007*"murder" + 0.006*"men" + 0.006*"violence" + 0.006*"public" + 0.006*"much"
+Topic #2: 0.018*"government" + 0.011*"abbas" + 0.008*"peace" + 0.008*"international" + 0.008*"unity" + 0.007*"war" + 0.007*"middle" + 0.006*"former" + 0.006*"political" + 0.006*"conflict"
+Topic #3: 0.018*"isis" + 0.018*"police" + 0.015*"abu" + 0.011*"jerusalem" + 0.010*"iraq" + 0.010*"funeral" + 0.008*"state" + 0.008*"fire" + 0.008*"khdeir" + 0.007*"khdeirs"
+Topic #4: 0.027*"jerusalem" + 0.025*"jewish" + 0.014*"light" + 0.013*"says" + 0.013*"railway" + 0.012*"line" + 0.009*"east" + 0.009*"across" + 0.008*"woman" + 0.008*"green"
+Topic #5: 0.009*"police" + 0.009*"jerusalem" + 0.007*"killing" + 0.007*"found" + 0.007*"gilad" + 0.006*"murder" + 0.006*"revenge" + 0.006*"home" + 0.006*"bodies" + 0.006*"security"
+
+--- Analyzing the period DURING Operation Protective Edge: 2014-07-08 to 2014-08-26 ---
+Found 587 articles for this period.
+
+--- Keyword Proximity Analysis (words near 'Gaza', 'Israel', 'Hamas', 'idf', 'palestine', 'palestinians') ---
+Top words near 'israel':
+	- gaza: 900
+	- hamas: 788
+	- said: 538
+	- israel: 376
+	- ceasefire: 348
+	- rockets: 321
+	- palestinian: 275
+	- israeli: 250
+	- bst: 231
+	- military: 221
+
+
+Top words near 'gaza':
+	- israel: 900
+	- israeli: 747
+	- hamas: 633
+	- said: 629
+	- killed: 466
+	- bst: 397
+	- people: 391
+	- strip: 348
+	- city: 342
+	- gaza: 340
+
+
+Top words near 'hamas':
+	- israel: 788
+	- gaza: 633
+	- said: 437
+	- ceasefire: 350
+	- israeli: 319
+	- hamas: 268
+	- palestinian: 248
+	- rockets: 221
+	- military: 176
+	- bst: 160
+
+
+Top words near 'idf':
+	- gaza: 152
+	- said: 111
+	- bst: 89
+	- july: 87
+	- israel: 83
+	- hamas: 80
+	- soldiers: 67
+	- idfspokesperson: 66
+	- israeli: 56
+	- rockets: 53
+
+
+Top words near 'palestinians':
+	- killed: 278
+	- gaza: 228
+	- israel: 163
+	- israeli: 150
+	- said: 113
+	- israelis: 109
+	- conflict: 82
+	- least: 78
+	- civilians: 74
+	- bst: 58
+
+
+Top words near 'palestine':
+	- israel: 56
+	- gaza: 39
+	- people: 20
+	- state: 20
+	- said: 18
+	- bst: 17
+	- liberation: 16
+	- free: 16
+	- july: 15
+	- children: 14
+
+
+--- General Collocations Analysis ---
+Top 10 Bigrams:
+[('guardianaus', 'politicslive'), ('arseniy', 'yatsenyuk'), ('bel', 'trew'), ('espirito', 'santo'), ('eviatar', 'manor'), ('gershon', 'baskin'), ('hannibal', 'directive'), ('hatuqa', 'daliahatuqa'), ('indhu', 'rubasingham'), ('kiryat', 'gat')]
+
+Top 10 Trigrams:
+[('ipads', 'iphones', 'kindles'), ('noga', 'tarnopolsky', 'ntarnopolsky'), ('sonia', 'dridi', 'soniadridi'), ('yannis', 'koutsomitis', 'yannikouts'), ('pcrispin', 'odey', 'dismisses'), ('desktops', 'laptops', 'ipads'), ('laptops', 'ipads', 'iphones'), ('odey', 'dismisses', 'bskybs'), ('pmax', 'mosley', 'sues'), ('avital', 'leibovich', 'avitalleibovich')]
+
+
+--- Article-Level Sentiment Analysis ---
+Mean Sentiment Score: -0.57
+Median Sentiment Score: -0.99
+Number of Positive Articles: 124 (21.12%)
+Number of Negative Articles: 462 (78.71%)
+Number of Neutral Articles: 1 (0.17%)
+
+
+--- Topic Modeling (LDA) ---
+Found 5 topics:
+Topic #1: 0.012*"bst" + 0.011*"ceasefire" + 0.005*"july" + 0.005*"rockets" + 0.005*"israels" + 0.005*"civilians" + 0.004*"fire" + 0.004*"rocket" + 0.004*"children" + 0.003*"idf"
+Topic #2: 0.005*"bst" + 0.004*"says" + 0.004*"government" + 0.003*"like" + 0.003*"jewish" + 0.003*"cameron" + 0.003*"even" + 0.003*"support" + 0.003*"party" + 0.003*"think"
+Topic #3: 0.010*"bst" + 0.005*"reports" + 0.005*"says" + 0.004*"government" + 0.004*"minister" + 0.004*"morning" + 0.004*"iraq" + 0.003*"day" + 0.003*"president" + 0.003*"state"
+Topic #4: 0.021*"bst" + 0.008*"bank" + 0.006*"year" + 0.005*"growth" + 0.005*"economy" + 0.005*"updated" + 0.005*"markets" + 0.004*"july" + 0.004*"rate" + 0.004*"market"
+Topic #5: 0.012*"bst" + 0.003*"gold" + 0.003*"like" + 0.003*"government" + 0.003*"games" + 0.003*"children" + 0.002*"men" + 0.002*"syria" + 0.002*"arab" + 0.002*"round"
+
+--- Analyzing the period AFTER Operation Protective Edge: 2014-08-27 to 2014-10-15 ---
+Found 114 articles for this period.
+
+--- Keyword Proximity Analysis (words near 'Gaza', 'Israel', 'Hamas', 'idf', 'palestine', 'palestinians') ---
+Top words near 'gaza':
+	- war: 50
+	- israel: 42
+	- israeli: 31
+	- recent: 29
+	- people: 26
+	- conflict: 25
+	- palestinian: 23
+	- strip: 23
+	- hamas: 22
+	- said: 20
+
+
+Top words near 'israel':
+	- gaza: 42
+	- war: 34
+	- hamas: 31
+	- israel: 30
+	- palestinian: 28
+	- said: 26
+	- security: 22
+	- government: 20
+	- state: 18
+	- palestinians: 17
+
+
+Top words near 'palestinians':
+	- israel: 17
+	- gaza: 15
+	- israelis: 12
+	- rights: 9
+	- people: 8
+	- israeli: 8
+	- war: 7
+	- even: 7
+	- would: 7
+	- hamas: 7
+
+
+Top words near 'hamas':
+	- israel: 31
+	- gaza: 22
+	- israeli: 19
+	- said: 18
+	- conflict: 12
+	- war: 12
+	- hamas: 10
+	- abu: 8
+	- also: 8
+	- groups: 7
+
+
+Top words near 'idf':
+	- defence: 7
+	- israel: 6
+	- forces: 5
+	- title: 4
+	- hamas: 3
+	- yes: 2
+	- security: 2
+	- air: 2
+	- things: 2
+	- two: 2
+
+
+Top words near 'palestine':
+	- state: 32
+	- recognise: 27
+	- recognition: 13
+	- israel: 9
+	- government: 9
+	- vote: 7
+	- statute: 6
+	- european: 6
+	- calling: 6
+	- countries: 6
+
+
+--- General Collocations Analysis ---
+Top 10 Bigrams:
+[('ahrar', 'alsham'), ('chuka', 'umunna'), ('gush', 'etzion'), ('gerry', 'adams'), ('jacqui', 'lambie'), ('modest', 'pause'), ('ackerman', 'attackerman'), ('herv', 'gourdel'), ('anjem', 'choudary'), ('douglas', 'carswell')]
+
+Top 10 Trigrams:
+[('tom', 'newton', 'dunn'), ('recep', 'tayyip', 'erdoan'), ('jim', 'sciutto', 'jimsciutto'), ('chuka', 'umunna', 'chukaumunna'), ('dept', 'defense', 'deptofdefense'), ('abdel', 'fatah', 'alsisi'), ('zaid', 'benjamin', 'zaidbenjamin'), ('balls', 'injures', 'journalist'), ('patrick', 'wintour', 'patrickwintour'), ('stronger', 'locational', 'constraints')]
+
+
+--- Article-Level Sentiment Analysis ---
+Mean Sentiment Score: -0.06
+Median Sentiment Score: -0.30
+Number of Positive Articles: 55 (48.25%)
+Number of Negative Articles: 58 (50.88%)
+Number of Neutral Articles: 1 (0.88%)
+
+
+--- Topic Modeling (LDA) ---
+Found 5 topics:
+Topic #1: 0.007*"bst" + 0.007*"syria" + 0.007*"president" + 0.006*"isis" + 0.006*"iraq" + 0.005*"obama" + 0.005*"islamic" + 0.005*"british" + 0.005*"palestinian" + 0.005*"minister"
+Topic #2: 0.006*"dont" + 0.006*"think" + 0.006*"says" + 0.006*"unit" + 0.006*"feel" + 0.006*"intelligence" + 0.005*"say" + 0.005*"much" + 0.005*"women" + 0.005*"get"
+Topic #3: 0.020*"bst" + 0.019*"says" + 0.012*"cameron" + 0.012*"isis" + 0.010*"syria" + 0.008*"strikes" + 0.007*"iraq" + 0.006*"air" + 0.006*"september" + 0.005*"obama"
+Topic #4: 0.011*"bst" + 0.009*"iraq" + 0.006*"says" + 0.006*"australian" + 0.005*"bill" + 0.004*"support" + 0.004*"debate" + 0.004*"political" + 0.004*"australia" + 0.004*"military"
+Topic #5: 0.010*"israeli" + 0.009*"hamas" + 0.007*"palestinian" + 0.005*"military" + 0.004*"palestinians" + 0.004*"israels" + 0.004*"conflict" + 0.004*"security" + 0.004*"peace" + 0.003*"recent"

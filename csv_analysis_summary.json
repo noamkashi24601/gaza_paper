@@ -1,0 +1,16 @@
+{
+  "total_articles": 2923,
+  "columns": [
+    "id",
+    "web_url",
+    "web_publication_date"
+  ],
+  "date_columns": [
+    "web_publication_date"
+  ],
+  "url_columns": [
+    "web_url"
+  ],
+  "section_columns": [],
+  "metadata_columns": []
+}
